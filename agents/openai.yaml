@@ -1,0 +1,4 @@
+interface:
+  display_name: "IEEE Writing"
+  short_description: "Draft, polish, and audit IEEE-style academic papers."
+  default_prompt: "Use $ieee-writing to draft an IEEE-style introduction for my paper."
